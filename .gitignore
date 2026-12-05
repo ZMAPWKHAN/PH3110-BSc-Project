@@ -1,4 +1,4 @@
-*.grib 
-*.grib.*.idx 
-*.nc 
+*.grib
+*.grib.*.idx
+*.nc
 .ipynb_checkpoints/
